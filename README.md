@@ -49,6 +49,7 @@ See [scripts/README.md](scripts/README.md) for a full tour of the algorithm and 
 ├── evaluation/             # Per-question eval dumps (.jsonl) and bootstrap CI summaries
 ├── docs/                   # Experiment tracking, run records, setup notes, patch history
 ├── tests/                  # Smoke tests 
+├── artifacts/              # Part 1.3 tensorboard
 ├── bootstrap.sh            # venv / environment setup
 ├── create_tpu_env.sh       # TPU VM environment setup
 ├── requirements.txt        # Python dependencies
